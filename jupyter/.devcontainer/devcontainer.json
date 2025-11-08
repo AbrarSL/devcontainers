@@ -1,0 +1,6 @@
+{
+    "name": "Jupyter Dev Environment",
+    "build": {
+        "dockerfile": "Containerfile"
+    }
+}
